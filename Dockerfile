@@ -1,6 +1,6 @@
 FROM ghcr.io/astral-sh/uv:python3.12-bookworm-slim
 
-ARG HERMES_REF=ec0a2c03d17ccc88d1778c7a53bb50e8a358a65a
+ARG HERMES_REF=076ab14cddd7009d692cbeca4ce6b672e7c35aec
 
 RUN apt-get update && \
     apt-get install -y --no-install-recommends \
